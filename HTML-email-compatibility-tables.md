@@ -1,4 +1,4 @@
-Purpose
+## Purpose
 
 HTML email compatibility tables is intended to be a complete list and versioned history of element, attribute and feature tests and results across a comprehensive spectrum of email rendering, including desktop applications, mobile applications and webmail clients within major browsers. 
 
